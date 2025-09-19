@@ -7,6 +7,12 @@
 #include <Adafruit_BME280.h>
 #include <ArduinoJson.h>
 
+#include "scheduler.h"
+#include "http_client.h"
+#include "storage.h"
+#include "fan_control.h"
+#include "power_monitor.h"
+
 // Pin definitions
 #define SD_CS 5
 #define FAN_PIN 18
@@ -75,6 +81,8 @@ void setupSensors() {
     return;
   }
   Serial.println("BME280 sensor initialized.");
+
+  setupFanControl();
 }
 
 void setupWebServer() {

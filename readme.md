@@ -103,16 +103,11 @@
 ## 📂 File Structure (Proposed)
 
 ```
-/project-root
-├── /web-ui # HTML, CSS, JS (served from SPIFFS/LittleFS)
-├── /src
-│ ├── main.cpp # entry point
-│ ├── scheduler.cpp
-│ ├── http_client.cpp
-│ ├── storage.cpp
-│ ├── fan_control.cpp
-│ ├── power_monitor.cpp
-├── /data
-│ ├── jobs.json # persistent job definitions
-│ └── runs.log # execution logs
+src/
+├── sketch.ino (main file)
+├── scheduler.h
+├── http_client.h
+├── storage.h
+├── fan_control.h
+└── power_monitor.h
 ```
